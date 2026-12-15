@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-643-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic6430",
+  "ontologySha256": "0b2cca9e2f4a8289fd1a92b210a6df5c269d15f142965c53c5ab6d13a0debe0e",
+  "ontologyMetadataSha256": "b16a00666ac52851337d288fabc310cf1b04dcff69da1ebe5753a487afdf4b28",
+  "sdkTreeSha256": "3d4c7de3b06f7b6bec02ad943aa29832500d0b6ca0de8f3415cfd7ce4f27d7c4",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "a74464dec98b7b6e6f78ea2fb5767db3fdfc606a6fb36bc18d966114bb754392"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "ffa67e5559ffd4180644b8226b3dcecc5fd6bbda2012c247a182d347441ca7cf"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "c22b2dbdb22030b6e3d3832aab9ea64767ecdf762f41ab6fb57988e53f276df4"
+    },
+    {
+      "path": "sdk/ontology/actions/approveGovernorGate.ts",
+      "sha256": "86382883be5ae89f355a8777b7e300acd5a5fb374a63e80d9592cec67b90a0e9"
+    },
+    {
+      "path": "sdk/ontology/actions/issueCapitalCallNotice.ts",
+      "sha256": "1a1cbcb0141a6f1572404c6238c2f8e9a7275ded16b695c8a6b1744082735d12"
+    },
+    {
+      "path": "sdk/ontology/actions/publishNavDisclosure.ts",
+      "sha256": "c408387da23fd704bff66b80149da0107436a961b2a714e685f7a74e4c68adac"
+    },
+    {
+      "path": "sdk/ontology/actions/recordLpSubscription.ts",
+      "sha256": "aa7916e6e2ed2d6c9e39f5ab7f2b0857d1b4fabb7cb8cb4d31be8fd19e0b3ecb"
+    },
+    {
+      "path": "sdk/ontology/actions/registerDocumentCustody.ts",
+      "sha256": "d6a6b023dc9a7b48cc01f9953addecf93305cc642fb2c6a17897601ac3698edc"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "89ad10b576a9b00bf2555eb24d773dae1c8747941995c31817cca971acfbf0cf"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "48f95aa2d7263ad8009590bc244812a3813f83b32feb67dbcf7f3dc98935b9be"
+    },
+    {
+      "path": "sdk/ontology/objects/CapitalCallNotice.ts",
+      "sha256": "89690650a1d496fec59a2cf3f62a1f58e52ec1f688c9b9aad11037f3390abe73"
+    },
+    {
+      "path": "sdk/ontology/objects/FundVehicle.ts",
+      "sha256": "9442664cab57031f8c828bc4e960a10b69f00e219332d68fdb2eda0007466250"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorGateDecision.ts",
+      "sha256": "e674c7f87eb1c75960cf3bb3c1f606eca62942265fae74a3c69f8d030935d77a"
+    },
+    {
+      "path": "sdk/ontology/objects/LimitedPartnerSubscription.ts",
+      "sha256": "a9ddb0537fb5bacfd85ddc7c995bd4b7f49aa88b34ab9e682f7ad013f8577629"
+    },
+    {
+      "path": "sdk/ontology/objects/NavDisclosure.ts",
+      "sha256": "2015b97c7fa6e04f15d365b8adb16d8e71154770bad5955fc13ca0487026b0c9"
+    },
+    {
+      "path": "sdk/ontology/objects/TrustDeedCustodyRecord.ts",
+      "sha256": "0128fb8de25979ea7fb0e604e00b82b548eabd6fe35143c53b167e1fa1aed264"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
