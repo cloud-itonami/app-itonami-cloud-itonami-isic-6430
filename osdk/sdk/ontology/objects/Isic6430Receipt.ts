@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { FundVehicle } from './FundVehicle.js';
+import type { Isic6430SchemeEntry } from './Isic6430SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,26 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace NavDisclosure {
+export namespace Isic6430Receipt {
   export type PropertyKeys =
+    | 'canonicalTargetId'
     | 'createdAt'
-    | 'disclosureId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'navValue'
-    | 'publishedAt'
-    | 'reportingPeriod'
-    | 'totalAum'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly navDisclosures: $SingleLinkAccessor<FundVehicle>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic6430SchemeEntry>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -44,21 +52,9 @@ export namespace NavDisclosure {
     /**
      *   property status: active
      *
-     *   display name: 'DisclosureId'
-     */
-    readonly disclosureId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'EgressPermitted'
      */
     readonly egressPermitted: $PropType['boolean'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -74,27 +70,39 @@ export namespace NavDisclosure {
     /**
      *   property status: active
      *
-     *   display name: 'NavValue'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly navValue: $PropType['double'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PublishedAt'
+     *   display name: 'ReceiptId'
      */
-    readonly publishedAt: $PropType['timestamp'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'ReportingPeriod'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly reportingPeriod: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'TotalAum'
+     *   display name: 'RootCid'
      */
-    readonly totalAum: $PropType['double'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace NavDisclosure {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<NavDisclosure, NavDisclosure.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic6430Receipt, Isic6430Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof NavDisclosure.Props = keyof NavDisclosure.Props,
-  > = $Osdk.Instance<NavDisclosure, OPTIONS, K>;
+    K extends keyof Isic6430Receipt.Props = keyof Isic6430Receipt.Props,
+  > = $Osdk.Instance<Isic6430Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof NavDisclosure.Props = keyof NavDisclosure.Props,
+    K extends keyof Isic6430Receipt.Props = keyof Isic6430Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface NavDisclosure extends $ObjectTypeDefinition {
+export interface Isic6430Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'NavDisclosure';
-  primaryKeyApiName: 'disclosureId';
+  apiName: 'Isic6430Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: NavDisclosure.ObjectSet;
-    props: NavDisclosure.Props;
-    linksType: NavDisclosure.Links;
-    strictProps: NavDisclosure.StrictProps;
-    requiredProps: 'disclosureId';
-    apiName: 'NavDisclosure';
-    description: 'A net asset value disclosure issued to limited partners for a reporting period.';
-    displayName: 'NAV Disclosure';
+    objectSet: Isic6430Receipt.ObjectSet;
+    props: Isic6430Receipt.Props;
+    linksType: Isic6430Receipt.Links;
+    strictProps: Isic6430Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic6430Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-6430.';
+    displayName: 'ISIC-6430 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,18 +160,24 @@ export interface NavDisclosure extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      navDisclosures: $ObjectMetadata.Link<FundVehicle, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic6430SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'disclosureId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -167,21 +187,9 @@ export interface NavDisclosure extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'DisclosureId'
-       */
-      disclosureId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'EgressPermitted'
        */
       egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -197,27 +205,39 @@ export interface NavDisclosure extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'NavValue'
+       *   display name: 'OntologyVerificationState'
        */
-      navValue: $PropertyDef<'double', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PublishedAt'
+       *   display name: 'ReceiptId'
        */
-      publishedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ReportingPeriod'
+       *   display name: 'RepositoryAnchorId'
        */
-      reportingPeriod: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'TotalAum'
+       *   display name: 'RootCid'
        */
-      totalAum: $PropertyDef<'double', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface NavDisclosure extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.NavDisclosure';
+    rid: 'ri.Isic6430Receipt';
     status: 'ACTIVE';
-    titleProperty: 'disclosureId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const NavDisclosure = {
+export const Isic6430Receipt = {
   type: 'object',
-  apiName: 'NavDisclosure',
+  apiName: 'Isic6430Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'disclosureId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.NavDisclosure',
+    rid: 'ri.Isic6430Receipt',
   },
-} satisfies NavDisclosure & { internalDoNotUseMetadata: { rid: string } } as NavDisclosure;
+} satisfies Isic6430Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic6430Receipt;
